@@ -130,6 +130,7 @@ Solving Coding Question to to be better than Yesterday!
 | [0561-array-partition](https://github.com/priyansu209/Leetcode-Solution/tree/master/0561-array-partition) |
 | [0594-longest-harmonious-subsequence](https://github.com/priyansu209/Leetcode-Solution/tree/master/0594-longest-harmonious-subsequence) |
 | [0643-maximum-average-subarray-i](https://github.com/priyansu209/Leetcode-Solution/tree/master/0643-maximum-average-subarray-i) |
+| [0704-binary-search](https://github.com/priyansu209/Leetcode-Solution/tree/master/0704-binary-search) |
 | [0821-shortest-distance-to-a-character](https://github.com/priyansu209/Leetcode-Solution/tree/master/0821-shortest-distance-to-a-character) |
 | [0832-flipping-an-image](https://github.com/priyansu209/Leetcode-Solution/tree/master/0832-flipping-an-image) |
 | [0877-stone-game](https://github.com/priyansu209/Leetcode-Solution/tree/master/0877-stone-game) |
@@ -242,6 +243,7 @@ Solving Coding Question to to be better than Yesterday!
 | [0374-guess-number-higher-or-lower](https://github.com/priyansu209/Leetcode-Solution/tree/master/0374-guess-number-higher-or-lower) |
 | [0441-arranging-coins](https://github.com/priyansu209/Leetcode-Solution/tree/master/0441-arranging-coins) |
 | [0633-sum-of-square-numbers](https://github.com/priyansu209/Leetcode-Solution/tree/master/0633-sum-of-square-numbers) |
+| [0704-binary-search](https://github.com/priyansu209/Leetcode-Solution/tree/master/0704-binary-search) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/priyansu209/Leetcode-Solution/tree/master/1346-check-if-n-and-its-double-exist) |
 ## Prefix Sum
 |  |
